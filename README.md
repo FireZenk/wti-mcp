@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/FireZenk/wti-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/FireZenk/wti-mcp/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![M8ven Verified](https://m8ven.ai/badge/mcp/firezenk-wti-mcp-sa9m5c?variant=verified)](https://m8ven.ai/mcp/firezenk-wti-mcp-sa9m5c?s=readme)
 
 An [MCP](https://modelcontextprotocol.io) server for [WebTranslateIt](https://webtranslateit.com). It lets an
 AI assistant look up keys and their translations, find what's left to translate, create and edit strings, save
